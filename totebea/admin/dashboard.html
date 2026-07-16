@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard Admin</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<div class="admin-container">
+
+    <aside class="sidebar">
+
+        <img src="../images/logo.jpg" class="admin-logo">
+
+        <h2>ToteBae</h2>
+
+        <ul>
+
+<li onclick="location.href='dashboard.html'">🏠 Dashboard</li>
+
+<li onclick="location.href='products.html'">👜 Produk</li>
+
+<li onclick="location.href='orders.html'">📦 Pesanan</li>
+
+<li onclick="location.href='customers.html'">👥 Customer</li>
+
+<li onclick="logoutAdmin()">🚪 Logout</li>
+
+</ul>
+
+    </aside>
+
+   <main class="content">
+
+    <h1>Dashboard Admin</h1>
+
+    <div class="cards">
+
+        <div class="card">
+            <h2 id="totalProduk">8</h2>
+            <p>Total Produk</p>
+        </div>
+
+        <div class="card">
+            <h2 id="totalOrder">0</h2>
+            <p>Total Pesanan</p>
+        </div>
+
+        <div class="card">
+            <h2 id="totalWishlist">0</h2>
+            <p>Wishlist</p>
+        </div>
+
+        <div class="card">
+            <h2>Rp0</h2>
+            <p>Pendapatan</p>
+        </div>
+
+    </div>
+
+    <!-- TEMPEL DI SINI -->
+    <div class="welcome-box">
+
+        <h2>👋 Selamat Datang Admin</h2>
+
+        <p>
+            Kelola produk, pesanan, dan pelanggan ToteBae
+            dengan mudah melalui dashboard ini.
+        </p>
+
+    </div>
+<div class="quick-info">
+
+    <div class="info-box">
+        🚚 Pengiriman Aktif
+        <h3 id="shippingCount">0</h3>
+    </div>
+
+    <div class="info-box">
+        ⭐ Produk Terjual
+        <h3 id="soldCount">0</h3>
+    </div>
+
+</div>
+</main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
